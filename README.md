@@ -1,0 +1,57 @@
+# Reddit API · Subreddit discussion map
+
+Compare post counts and median replies by subreddit. 分社区计算样本数与评论数中位数。未返回 ext.subreddit 时单列为 unknown，评论数缺失不计入中位数。
+
+[中文接口说明](https://onefeedapi.com/zh/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api) · [API reference](https://onefeedapi.com/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api)
+
+## 本地运行 · Offline demo
+
+Python 3.9+ · No key or installation required. All demo records are synthetic.
+
+```sh
+python3 report.py
+python3 -m unittest
+```
+
+<details><summary>示例输出 · Sample output</summary>
+
+```json
+{
+  "source": "demo",
+  "items_received": 2,
+  "report": [
+    {
+      "community": "coffee",
+      "posts": 2,
+      "reported": 2,
+      "median_comments": 5.0
+    }
+  ],
+  "has_more": false,
+  "billing": null
+}
+```
+</details>
+
+Use `python3 report.py --input private/page.json` to analyze a saved OneFeedAPI page locally. Keep customer data outside version control. Missing values remain unknown.
+
+## 实时查询 · One paid page
+
+`GET /v1/reddit/posts/search` · `reddit.posts.search`
+
+```json
+{
+  "query": "coffee grinder"
+}
+```
+
+Install the [Python SDK](https://github.com/onefeedapi/onefeedapi-python) and set ONEFEED_API_KEY in your local secret manager. Check [current pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api) first. Replace the example input with a public search term.
+
+```sh
+python3 -m pip install onefeedapi==0.1.0
+python3 report.py --live "coffee grinder" --max-price 0.002
+```
+
+仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
+
+Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
