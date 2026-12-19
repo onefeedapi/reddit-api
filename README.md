@@ -55,3 +55,9 @@ python3 report.py --live "coffee grinder" --max-price 0.002
 仅显式使用 `--live` 才发起查询。每次运行只取一页，不会自动翻页或重试。上限单位为美元。空结果或部分异常也可能收费，请核对回执。单页样本不能代表全平台。
 
 Each live run creates a new request. Empty pages and some errors can incur charges. Check the receipt before running again. Never share credentials or raw customer records in issues.
+
+**[Reddit 社区讨论比较](https://onefeedapi.com/zh/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api&utm_content=field_note)**
+
+把回复数中位数和样本条数放在一起。只有一篇帖子的社区，其“中位数”就是这一篇的回复数。
+
+Include sample sizes so one viral post does not stand in for an entire subreddit.
