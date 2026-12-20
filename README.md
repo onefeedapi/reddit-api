@@ -1,8 +1,12 @@
-# Reddit API · Subreddit discussion map
+# Reddit 帖子搜索 API 与社区讨论分析 · Search Reddit posts and compare subreddit discussions
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api&utm_content=readme_en)
 
 Compare post counts and median replies by subreddit. 分社区计算样本数与评论数中位数。未返回 ext.subreddit 时单列为 unknown，评论数缺失不计入中位数。
 
-[中文接口说明](https://onefeedapi.com/zh/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api) · [API reference](https://onefeedapi.com/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api)
+[中文接口说明](https://onefeedapi.com/zh/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api) · [API reference](https://onefeedapi.com/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=reddit-api)
 
 ## 本地运行 · Offline demo
 
